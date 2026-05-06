@@ -1,6 +1,6 @@
 # text2sql-service
 
-FastAPI service for sending natural language SQL queries to the [TMS](https://github.com/clearsky-ai/task-management) built with LlamaIndex + Azure OpenAI.
+FastAPI service for converting natural language SQL queries. Built with LlamaIndex + Azure OpenAI.
 
 ## Quickstart
 
